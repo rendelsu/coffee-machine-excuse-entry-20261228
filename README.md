@@ -6,6 +6,6 @@
 
 Entry for the make.fun bounty "The Funniest One-Line Excuse Your Coffee
 Machine Gave for Being Slow on Monday". `main.ts` writes a single
-114-character excuse in the coffee machine's own voice to
+148-character excuse in the coffee machine's own voice to
 `/output/entry.txt`: Monday forced through nine bars and wet beans,
-escaping one drip at a time.
+escaping one drip at a time — the same speed you'll escape Monday.
